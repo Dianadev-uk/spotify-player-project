@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Spotify Player Project</title>
+</head>
+<body>
+    <main class="app">
+        <section class="now-playing" aria-label="Music player">
+            <div class="cover-wrap">
+                <img class="cover" src="images/guitar.jpg" alt="Current song cover">
+            </div>
+
+            <div class="description">
+                <p class="eyebrow">Now playing</p>
+                <h1>Golden Hour</h1>
+                <p class="artist">Telecasted</p>
+            </div>
+
+            <div class="duration">
+                <button class="bar" type="button" aria-label="Seek through song">
+                    <progress value="0" max="100"></progress>
+                    <span class="point"></span>
+                </button>
+                <div class="time">
+                    <p class="start">0:00</p>
+                    <p class="end">0:00</p>
+                </div>
+            </div>
+
+            <div class="player">
+                <button class="control setas previous" type="button" aria-label="Previous song">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control main-control play-button" type="button" aria-label="Play">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="control main-control pause-button" type="button" aria-label="Pause">
+                    <i class="fas fa-pause"></i>
+                </button>
+                <button class="control setas next" type="button" aria-label="Next song">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+            </div>
+
+            <audio></audio>
+        </section>
+
+        <section class="playlist-panel" aria-label="Playlist">
+            <div class="playlist-header">
+                <p class="eyebrow">Playlist</p>
+                <h2>10 free tracks</h2>
+            </div>
+            <ol class="playlist"></ol>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
